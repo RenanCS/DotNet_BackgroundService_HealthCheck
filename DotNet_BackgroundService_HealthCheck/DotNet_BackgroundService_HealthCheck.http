@@ -1,0 +1,6 @@
+@DotNet_BackgroundService_HealthCheck_HostAddress = http://localhost:5217
+
+GET {{DotNet_BackgroundService_HealthCheck_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
